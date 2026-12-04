@@ -1,5 +1,5 @@
 ﻿# PROYEK-2-ALGORITMA-DAN-STRUKTUR-DATA
 Raditya Maulana Ahmad (255150707111057)
 Baldy Basyir Abdillah (255150701111027)
-Muhammad Daffa Haqsyah ()
+Muhammad Daffa Haqsyah (255150707111054)
 Rafi Raihan Gastiadi (255150701111030)
